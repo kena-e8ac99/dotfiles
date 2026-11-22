@@ -16,7 +16,7 @@ export LESS_TERMCAP_se='\e[0m'
 export LESS_TERMCAP_so='\e[01;44;33m'
 export LESS_TERMCAP_ue='\e[0m'
 export LESS_TERMCAP_us='\e[01;32m'
-export PATH="$PATH:$HOME/bin"
+export PATH="$PATH:$HOME/bin:$HOME/.local/bin"
 
 # Aliases
 alias ls='ls --color=auto'
@@ -69,3 +69,7 @@ __set_prompt() {
     PS1="${PS1}\[\033[31m\$\033[0m\] "
   fi
 }
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/kena/.local/bin:$PATH"
